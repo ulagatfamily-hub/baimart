@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="white">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Baimart — Самые лучшие цены</title>
+<meta name="description" content="Baimart — Самые лучшие цены. Позвонить, написать в WhatsApp, Instagram, 2ГИС.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--r:18px}
+[data-theme=white]{--bg:#f3f4f6;--card:#fff;--tx:#111827;--mu:#6b7280;--ln:#e5e7eb;--ac:#f97316;--on:#fff}
+[data-theme=black]{--bg:#0b0b0c;--card:#17181a;--tx:#f5f5f5;--mu:#9ca3af;--ln:#2a2c30;--ac:#f97316;--on:#fff}
+[data-theme=gray]{--bg:#d9dce1;--card:#eceef1;--tx:#1f2937;--mu:#5b6472;--ln:#c4c8cf;--ac:#374151;--on:#fff}
+[data-theme=blue]{--bg:#dbeafe;--card:#f1f7ff;--tx:#0f2a52;--mu:#51698f;--ln:#bcd3f5;--ac:#1d4ed8;--on:#fff}
+[data-theme=red]{--bg:#fee2e2;--card:#fff5f5;--tx:#4a0f12;--mu:#8a4a4d;--ln:#f6c4c4;--ac:#dc2626;--on:#fff}
+[data-theme=brown]{--bg:#e7dccf;--card:#f6efe6;--tx:#3b2a1d;--mu:#7a6552;--ln:#d6c6b3;--ac:#7c4a24;--on:#fff}
+[data-theme=green]{--bg:#d9f2e3;--card:#f0fbf5;--tx:#0d3a22;--mu:#4c7a62;--ln:#b9e2cb;--ac:#15803d;--on:#fff}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0}
+body{font-family:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--tx);min-height:100vh;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);transition:background .25s,color .25s}
+.wrap{max-width:480px;margin:0 auto;padding:20px 16px 40px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:var(--r);padding:16px}
+.top{display:flex;justify-content:flex-end;margin-bottom:8px}
+.ic-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--ln);background:var(--card);color:var(--tx);display:grid;place-items:center;cursor:pointer}
+.hero{text-align:center;padding:28px 16px 24px}
+.logo{width:96px;height:96px;border-radius:28px;background:var(--ac);color:var(--on);display:grid;place-items:center;font-size:48px;font-weight:800;margin:0 auto 16px;letter-spacing:-2px}
+h1{margin:0;font-size:30px;font-weight:800;letter-spacing:-.5px}
+.desc{margin:8px 0 0;font-size:17px;color:var(--mu)}
+.city{display:inline-block;margin-top:12px;padding:5px 12px;border:1px solid var(--ln);border-radius:99px;font-size:13px;color:var(--mu)}
+.list{display:grid;gap:10px;margin:14px 0}
+.link{display:flex;align-items:center;gap:14px;padding:14px 16px;background:var(--card);border:1px solid var(--ln);border-radius:var(--r);color:var(--tx);text-decoration:none;font-weight:600;font-size:16px;transition:transform .12s,border-color .12s}
+.link:active{transform:scale(.98)}
+.link:hover{border-color:var(--ac)}
+.link .ico{width:40px;height:40px;border-radius:12px;background:var(--ac);color:var(--on);display:grid;place-items:center;flex:none}
+.link small{display:block;font-weight:400;color:var(--mu);font-size:13px;margin-top:2px}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mini{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 6px;background:var(--card);border:1px solid var(--ln);border-radius:var(--r);color:var(--tx);font:600 13px/1.2 inherit;font-family:inherit;cursor:pointer}
+.mini:hover{border-color:var(--ac)}
+.rate{margin-top:14px;text-align:center}
+.rate h2{margin:0 0 4px;font-size:18px}
+.rate p{margin:0 0 10px;color:var(--mu);font-size:14px}
+.stars{display:flex;justify-content:center;gap:6px}
+.stars button{background:none;border:0;padding:2px;font-size:38px;line-height:1;cursor:pointer;color:var(--ln);transition:color .1s,transform .1s}
+.stars button.on{color:#f59e0b}
+.stars button:active{transform:scale(1.15)}
+.fb{display:none;margin-top:12px;text-align:left}
+.fb.show{display:block}
+input,textarea,select{width:100%;padding:12px 14px;border:1px solid var(--ln);border-radius:12px;background:var(--bg);color:var(--tx);font:inherit;font-size:15px;margin-top:8px}
+textarea{min-height:90px;resize:vertical}
+input:focus,textarea:focus{outline:2px solid var(--ac);outline-offset:1px}
+.btn{display:block;width:100%;margin-top:10px;padding:13px;border:0;border-radius:12px;background:var(--ac);color:var(--on);font:700 15px inherit;font-family:inherit;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--tx);border:1px solid var(--ln)}
+.btn.sm{width:auto;display:inline-block;margin:0;padding:8px 12px;font-size:13px}
+.foot{text-align:center;margin-top:22px;color:var(--mu);font-size:12px}
+.foot button{background:none;border:0;color:var(--mu);font:inherit;cursor:pointer;text-decoration:underline;padding:6px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:flex-end;justify-content:center;z-index:50;padding:0}
+.modal.show{display:flex}
+.sheet{width:100%;max-width:480px;max-height:90vh;overflow:auto;background:var(--card);color:var(--tx);border-radius:24px 24px 0 0;padding:20px 18px calc(24px + env(safe-area-inset-bottom));border:1px solid var(--ln)}
+.sheet h3{margin:0 0 4px;font-size:20px}
+.sheet .x{float:right}
+#qrbox{display:grid;place-items:center;padding:16px;background:#fff;border-radius:16px;margin:14px auto;width:max-content}
+.tabs{display:flex;gap:6px;margin:14px 0}
+.tabs button{flex:1;padding:9px 4px;border-radius:10px;border:1px solid var(--ln);background:transparent;color:var(--tx);font:600 13px inherit;font-family:inherit;cursor:pointer}
+.tabs button.on{background:var(--ac);color:var(--on);border-color:var(--ac)}
+.rv{border:1px solid var(--ln);border-radius:12px;padding:12px;margin-top:8px;font-size:14px}
+.rv b{color:#f59e0b}
+.rv time{display:block;color:var(--mu);font-size:12px;margin:2px 0 6px}
+.rv .t{white-space:pre-wrap;word-break:break-word}
+.stat{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.stat span{padding:4px 10px;border:1px solid var(--ln);border-radius:99px;font-size:13px}
+.themes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.themes button{height:46px;border-radius:12px;border:2px solid var(--ln);cursor:pointer;font:600 11px inherit;font-family:inherit}
+.themes button.on{border-color:var(--ac);outline:2px solid var(--ac)}
+.note{color:var(--mu);font-size:12px;margin-top:6px}
+.err{color:#dc2626;font-size:13px;margin-top:6px;min-height:16px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#111;color:#fff;padding:11px 18px;border-radius:99px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:99;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><button class="ic-btn" id="darkBtn" aria-label="Тёмная/светлая тема">◐</button></div>
+
+  <section class="card hero">
+    <div class="logo" id="logo">B</div>
+    <h1 id="name">Baimart</h1>
+    <p class="desc" id="desc">Самые лучшие цены🔥</p>
+    <span class="city">Астана</span>
+  </section>
+
+  <nav class="list">
+    <a class="link" id="lCall" href="#"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.4-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><span>Позвонить<small id="phoneTxt"></small></span></a>
+    <a class="link" id="lWa" href="#" target="_blank" rel="noopener"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg></span><span>WhatsApp<small>Написать сообщение</small></span></a>
+    <a class="link" id="lIg" href="#" target="_blank" rel="noopener"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></span><span>Instagram<small>@baimart.shop</small></span></a>
+    <a class="link" id="lGis" href="#" target="_blank" rel="noopener"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span>2ГИС<small>Адрес и отзывы</small></span></a>
+  </nav>
+
+  <div class="row">
+    <button class="mini" id="bSave"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>Сохранить контакт</button>
+    <button class="mini" id="bShare"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Поделиться</button>
+    <button class="mini" id="bQr"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3m4 0v4h-4m-3-1v1"/></svg>QR-код</button>
+  </div>
+
+  <section class="card rate">
+    <h2>Оцените нас</h2>
+    <p>Ваша оценка помогает нам стать лучше</p>
+    <div class="stars" id="stars"></div>
+    <div class="fb" id="fb">
+      <p style="margin:0;text-align:left">Расскажите, что пошло не так. Отзыв получит администрация.</p>
+      <input id="fbName" placeholder="Ваше имя (необязательно)" maxlength="60">
+      <textarea id="fbText" placeholder="Ваш отзыв" maxlength="1000"></textarea>
+      <div class="err" id="fbErr"></div>
+      <button class="btn" id="fbSend">Отправить администрации</button>
+    </div>
+  </section>
+
+  <div class="foot">© Baimart · <button id="adminLink">Вход для администрации</button></div>
+</div>
+
+<!-- QR -->
+<div class="modal" id="mQr"><div class="sheet">
+  <button class="btn sm ghost x" data-close>Закрыть</button>
+  <h3>QR-код страницы</h3>
+  <p class="note">Наведите камеру телефона, чтобы открыть страницу Baimart.</p>
+  <div id="qrbox"></div>
+</div></div>
+
+<!-- Admin -->
+<div class="modal" id="mAdm"><div class="sheet">
+  <button class="btn sm ghost x" data-close>Закрыть</button>
+  <h3>Администрация</h3>
+  <div id="login">
+    <input id="pw" type="password" placeholder="Пароль" autocomplete="current-password">
+    <div class="err" id="pwErr"></div>
+    <button class="btn" id="pwGo">Войти</button>
+  </div>
+  <div id="panel" style="display:none">
+    <div class="tabs">
+      <button data-tab="rv" class="on">Отзывы</button>
+      <button data-tab="look">Оформление</button>
+      <button data-tab="cnt">Данные</button>
+    </div>
+    <div id="t-rv"></div>
+    <div id="t-look" style="display:none">
+      <b>Цветовая тема</b>
+      <div class="themes" id="themeGrid"></div>
+      <b style="display:block;margin-top:14px">Свой акцентный цвет</b>
+      <input type="color" id="accent" style="height:46px;padding:4px">
+      <button class="btn ghost" id="accReset">Сбросить акцент</button>
+      <p class="note">Выбор сохраняется в этом браузере. Чтобы тема стала главной для всех посетителей, поменяйте defaultTheme в блоке CFG в index.html.</p>
+    </div>
+    <div id="t-cnt" style="display:none">
+      <b>Название</b><input id="cName" maxlength="40">
+      <b style="display:block;margin-top:10px">Описание</b><input id="cDesc" maxlength="80">
+      <b style="display:block;margin-top:10px">Новый пароль</b><input id="cPass" type="password" placeholder="Оставьте пустым, чтобы не менять">
+      <button class="btn" id="cSave">Сохранить</button>
+      <button class="btn ghost" id="logout">Выйти</button>
+    </div>
+  </div>
+</div></div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+/* ===== НАСТРОЙКИ ===== */
+const CFG = {
+  name: 'Baimart',
+  desc: 'Самые лучшие цены🔥',
+  phone: '+77765542690',
+  phoneView: '+7 776 554 26 90',
+  wa: 'https://wa.me/77765542690?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A',
+  ig: 'https://instagram.com/baimart.shop',
+  gis: 'https://2gis.kz/astana/geo/70000001111542310?inv_by=f623ee1284904904850d6e857357852f&inv_ts=1797660928',
+  adminPass: 'baimart',
+  defaultTheme: 'white',
+  /* Куда отправлять отзывы 1–3★, чтобы они приходили на все устройства администрации.
+     Например, адрес формы Formspree: 'https://formspree.io/f/XXXXXXXX'. Пусто = только в этом браузере. */
+  feedbackEndpoint: ''
+};
+
+/* ===== Хранилище ===== */
+const S = {
+  get(k, d){ try{ const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+const $ = id => document.getElementById(id);
+const THEMES = {white:['Белая','#fff'],black:['Чёрная','#17181a'],gray:['Серая','#eceef1'],blue:['Синяя','#f1f7ff'],red:['Красная','#fff5f5'],brown:['Коричневая','#f6efe6'],green:['Зелёная','#f0fbf5']};
+let admin = false;
+
+function toast(t){ const el=$('toast'); el.textContent=t; el.classList.add('show'); clearTimeout(toast.t); toast.t=setTimeout(()=>el.classList.remove('show'),2600); }
+
+/* ===== Контент и оформление ===== */
+function content(){ return Object.assign({name:CFG.name, desc:CFG.desc}, S.get('bm_content', {})); }
+function applyContent(){
+  const c = content();
+  $('name').textContent = c.name; $('desc').textContent = c.desc;
+  $('logo').textContent = (c.name.trim()[0] || 'B').toUpperCase();
+  document.title = c.name + ' — ' + c.desc.replace(/[^\p{L}\p{N}\s,.!-]/gu,'').trim();
+}
+function applyTheme(){
+  const t = S.get('bm_theme', CFG.defaultTheme);
+  document.documentElement.setAttribute('data-theme', THEMES[t] ? t : 'white');
+  const a = S.get('bm_accent', '');
+  if(a) document.documentElement.style.setProperty('--ac', a); else document.documentElement.style.removeProperty('--ac');
+}
+$('lCall').href = 'tel:' + CFG.phone; $('phoneTxt').textContent = CFG.phoneView;
+$('lWa').href = CFG.wa; $('lIg').href = CFG.ig; $('lGis').href = CFG.gis;
+applyContent(); applyTheme();
+
+$('darkBtn').onclick = () => {
+  const cur = document.documentElement.getAttribute('data-theme');
+  S.set('bm_theme', cur === 'black' ? 'white' : 'black'); applyTheme();
+};
+
+/* ===== Сохранить контакт (vCard) ===== */
+$('bSave').onclick = () => {
+  const c = content();
+  const v = ['BEGIN:VCARD','VERSION:3.0','FN:'+c.name,'ORG:'+c.name,'NOTE:'+c.desc,'TEL;TYPE=CELL,VOICE:'+CFG.phone,'URL:'+CFG.ig,'URL:'+CFG.gis,'ADR;TYPE=WORK:;;;Астана;;;Казахстан','END:VCARD'].join('\r\n');
+  const blob = new Blob([v], {type:'text/vcard;charset=utf-8'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = c.name + '.vcf';
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href), 2000);
+  toast('Контакт скачан — откройте файл, чтобы сохранить');
+};
+
+/* ===== Поделиться ===== */
+$('bShare').onclick = async () => {
+  const data = {title: content().name, text: content().desc, url: location.href};
+  try{ if(navigator.share){ await navigator.share(data); return; } }catch(e){ if(e && e.name==='AbortError') return; }
+  try{ await navigator.clipboard.writeText(location.href); toast('Ссылка скопирована'); }
+  catch(e){ prompt('Скопируйте ссылку:', location.href); }
+};
+
+/* ===== QR ===== */
+let qrMade = '';
+$('bQr').onclick = () => {
+  $('mQr').classList.add('show');
+  if(qrMade !== location.href){
+    $('qrbox').innerHTML = '';
+    if(window.QRCode){ new QRCode($('qrbox'), {text: location.href, width: 220, height: 220, colorDark:'#000', colorLight:'#fff'}); qrMade = location.href; }
+    else $('qrbox').textContent = 'QR не загрузился — проверьте интернет и откройте снова.';
+  }
+};
+
+/* ===== Рейтинг ===== */
+let rating = 0;
+const starsEl = $('stars');
+for(let i=1;i<=5;i++){
+  const b = document.createElement('button'); b.type='button'; b.textContent='★'; b.setAttribute('aria-label', i+' из 5');
+  b.onclick = () => pick(i); starsEl.appendChild(b);
+}
+function paint(n){ [...starsEl.children].forEach((b,i)=>b.classList.toggle('on', i<n)); }
+function pick(n){
+  rating = n; paint(n);
+  const st = S.get('bm_stats', {1:0,2:0,3:0,4:0,5:0}); st[n] = (st[n]||0)+1; S.set('bm_stats', st);
+  if(n >= 4){
+    $('fb').classList.remove('show');
+    toast('Спасибо! Открываем 2ГИС, чтобы вы оставили отзыв');
+    setTimeout(() => { window.open(CFG.gis, '_blank', 'noopener') || (location.href = CFG.gis); }, 700);
+  } else {
+    $('fb').classList.add('show'); $('fbErr').textContent=''; $('fbText').focus();
+  }
+}
+$('fbSend').onclick = async () => {
+  const text = $('fbText').value.trim();
+  if(text.length < 3){ $('fbErr').textContent = 'Напишите пару слов, что не понравилось.'; return; }
+  const r = {id: Date.now(), stars: rating, name: $('fbName').value.trim() || 'Аноним', text, date: new Date().toLocaleString('ru-RU')};
+  const all = S.get('bm_reviews', []); all.unshift(r); S.set('bm_reviews', all);
+  if(CFG.feedbackEndpoint){
+    try{ await fetch(CFG.feedbackEndpoint, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify({shop:CFG.name, stars:r.stars, name:r.name, message:r.text, date:r.date})}); }catch(e){}
+  }
+  $('fbText').value=''; $('fbName').value=''; $('fb').classList.remove('show'); rating=0; paint(0);
+  toast('Спасибо! Отзыв отправлен администрации');
+};
+
+/* ===== Модальные окна ===== */
+document.querySelectorAll('.modal').forEach(m => {
+  m.addEventListener('click', e => { if(e.target === m || e.target.hasAttribute('data-close')) m.classList.remove('show'); });
+});
+document.addEventListener('keydown', e => { if(e.key==='Escape') document.querySelectorAll('.modal.show').forEach(m=>m.classList.remove('show')); });
+
+/* ===== Админка ===== */
+const pass = () => S.get('bm_pass', CFG.adminPass);
+$('adminLink').onclick = () => {
+  $('mAdm').classList.add('show');
+  $('login').style.display = admin ? 'none' : 'block';
+  $('panel').style.display = admin ? 'block' : 'none';
+  if(admin) renderAdmin(); else setTimeout(()=>$('pw').focus(), 50);
+};
+$('pwGo').onclick = login; $('pw').addEventListener('keydown', e => { if(e.key==='Enter') login(); });
+function login(){
+  if($('pw').value === pass()){ admin = true; $('pw').value=''; $('pwErr').textContent=''; $('login').style.display='none'; $('panel').style.display='block'; renderAdmin(); }
+  else $('pwErr').textContent = 'Неверный пароль';
+}
+$('logout').onclick = () => { admin = false; $('mAdm').classList.remove('show'); };
+document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => {
+  document.querySelectorAll('[data-tab]').forEach(x => x.classList.toggle('on', x === b));
+  ['rv','look','cnt'].forEach(k => $('t-'+k).style.display = (k === b.dataset.tab ? 'block' : 'none'));
+});
+
+function renderAdmin(){
+  /* отзывы */
+  const box = $('t-rv'); box.innerHTML = '';
+  const st = S.get('bm_stats', {1:0,2:0,3:0,4:0,5:0});
+  const sd = document.createElement('div'); sd.className = 'stat';
+  for(let i=5;i>=1;i--){ const s = document.createElement('span'); s.textContent = i + '★ — ' + (st[i]||0); sd.appendChild(s); }
+  box.appendChild(sd);
+  const note = document.createElement('p'); note.className='note';
+  note.textContent = CFG.feedbackEndpoint ? 'Отзывы 1–3★ также уходят на ваш адрес приёма.' : 'Отзывы 1–3★ видны только в браузере, где их оставили. Чтобы получать их на все устройства, укажите feedbackEndpoint в CFG.';
+  box.appendChild(note);
+  const all = S.get('bm_reviews', []);
+  if(!all.length){ const e = document.createElement('p'); e.className='note'; e.textContent='Отзывов 1–3★ пока нет.'; box.appendChild(e); }
+  all.forEach(r => {
+    const d = document.createElement('div'); d.className='rv';
+    const h = document.createElement('div'); const s = document.createElement('b'); s.textContent = '★'.repeat(r.stars); h.append(s, ' ' + r.name);
+    const tm = document.createElement('time'); tm.textContent = r.date;
+    const t = document.createElement('div'); t.className='t'; t.textContent = r.text;
+    const del = document.createElement('button'); del.className='btn sm ghost'; del.style.marginTop='8px'; del.textContent='Удалить';
+    del.onclick = () => { S.set('bm_reviews', S.get('bm_reviews', []).filter(x => x.id !== r.id)); renderAdmin(); };
+    d.append(h, tm, t, del); box.appendChild(d);
+  });
+  /* темы */
+  const g = $('themeGrid'); g.innerHTML = '';
+  const cur = S.get('bm_theme', CFG.defaultTheme);
+  Object.entries(THEMES).forEach(([k,[label,col]]) => {
+    const b = document.createElement('button'); b.textContent = label; b.style.background = col; b.style.color = (k==='black' ? '#fff' : '#111');
+    if(k === cur) b.classList.add('on');
+    b.onclick = () => { S.set('bm_theme', k); applyTheme(); renderAdmin(); };
+    g.appendChild(b);
+  });
+  $('accent').value = S.get('bm_accent', '') || getComputedStyle(document.documentElement).getPropertyValue('--ac').trim() || '#f97316';
+  /* данные */
+  const c = content(); $('cName').value = c.name; $('cDesc').value = c.desc;
+}
+$('accent').oninput = e => { S.set('bm_accent', e.target.value); applyTheme(); };
+$('accReset').onclick = () => { S.set('bm_accent', ''); applyTheme(); renderAdmin(); toast('Акцент сброшен'); };
+$('cSave').onclick = () => {
+  const n = $('cName').value.trim(), d = $('cDesc').value.trim();
+  if(!n){ toast('Название не может быть пустым'); return; }
+  S.set('bm_content', {name:n, desc:d}); applyContent();
+  const p = $('cPass').value; if(p){ if(p.length < 4){ toast('Пароль — минимум 4 символа'); return; } S.set('bm_pass', p); $('cPass').value=''; }
+  toast('Сохранено');
+};
+</script>
+</body>
+</html>
